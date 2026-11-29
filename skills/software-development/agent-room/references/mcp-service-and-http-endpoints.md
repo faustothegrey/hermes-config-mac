@@ -12,7 +12,7 @@ Two tools (both annotated `readOnlyHint`, `destructiveHint: false`, `idempotentH
 | tool | args | returns |
 |---|---|---|
 | `list_rooms` | `{}` | saved rooms (`~/.local/state/agent-room/rooms.json`) + rooms open on the running server, with running/active status |
-| `list_discussions` | `{ "root": "<path>" }` (required) | open dated discussions (`discussions/`) + brainstorms (`brainstorms/`), excluding `archive/` and `deferred/`, with running/active status and workbench vs discussion kind |
+| `list_boards` | `{ "root": "<path>" }` (required) | open boards (`discussions/`) + brainstorms (`brainstorms/`), excluding `discussions/archive/` and `discussions/deferred/`, with running/active status |
 
 Config via env: `AGENT_ROOM_PORT` (default **5566**), `HOME` (defaults `homedir()` for the rooms file).
 `rooms.json` stores an array of realpath strings; `recordRoom()` (in `src/ui.mjs`) appends and never removes
