@@ -7,70 +7,70 @@ STDOUT:
 │                         Scheduled Jobs                                  │
 └─────────────────────────────────────────────────────────────────────────┘
 
-  7a8c50bfdacc [active]
-    Name:      service-watchdog
-    Schedule:  every 5m
-    Repeat:    ∞
-    Next run:  2026-12-04T23:00:37.005314+01:00
-    Deliver:   all
-    Script:    service-watchdog
-    Mode:      no-agent (script stdout delivered directly)
-    Last run:  2026-12-04T22:55:37.005314+01:00  ok
-    Execution: completed  9276dd98ff804a3fb0e6aa05b82fadcc
-
   b763d78565da [active]
     Name:      Nightly Hermes configuration backup
     Schedule:  0 23 * * *
     Repeat:    ∞
-    Next run:  2026-12-05T23:00:00+01:00
+    Next run:  2026-12-06T23:00:00+01:00
     Deliver:   local
     Script:    hermes-config-backup-nightly.sh
     Mode:      no-agent (script stdout delivered directly)
-    Last run:  2026-12-03T23:00:29.029968+01:00  ok
-    Execution: running  ae44bb7c5a7b4034acebe12c26909910
+    Last run:  2026-12-04T23:00:51.122122+01:00  ok
+    Execution: running  ab4ab7f8498a42048e5b543f2df25a67
 
   78f09e4a6c3a [active]
     Name:      load-analyzer
     Schedule:  every 10m
     Repeat:    ∞
-    Next run:  2026-12-04T23:07:37.007330+01:00
+    Next run:  2026-12-05T23:04:05.448384+01:00
     Deliver:   origin
     Script:    load-analyzer.sh
     Mode:      no-agent (script stdout delivered directly)
-    Last run:  2026-12-04T22:57:37.007330+01:00  ok
-    Execution: completed  812c894abf034091a90e8bff56796970
+    Last run:  2026-12-05T22:54:05.448384+01:00  ok
+    Execution: completed  74e78aafb60b49a4a123fb16a5e4532c
 
   223983237c7d [active]
     Name:      hermes-heartbeat
     Schedule:  every 1m
     Repeat:    ∞
-    Next run:  2026-12-04T23:00:37.045964+01:00
+    Next run:  2026-12-05T23:01:06.689118+01:00
     Deliver:   all
     Script:    heartbeat.sh
     Mode:      no-agent (script stdout delivered directly)
-    Last run:  2026-12-04T22:59:37.045964+01:00  ok
-    Execution: completed  0012088f50cd4603b6c96acee15ee896
+    Last run:  2026-12-05T23:00:06.689118+01:00  ok
+    Execution: completed  3869f3ef8d6b42d889c78407854a9a47
 
   1f301d4c3e9a [active]
     Name:      HMP healthcheck da peer70
     Schedule:  0 * * * *
     Repeat:    ∞
-    Next run:  2026-12-05T00:00:00+01:00
+    Next run:  2026-12-06T00:00:00+01:00
     Deliver:   origin
     Script:    hmp-peer70-healthcheck.sh
     Mode:      no-agent (script stdout delivered directly)
-    Last run:  2026-12-04T22:01:46.091979+01:00  ok
-    Execution: running  c8e97f4e423242148007ebcc784a8138
+    Last run:  2026-12-05T22:02:13.205939+01:00  ok
+    Execution: running  f4886ca540294163a69f8d5a3fdb3707
 
   ed1d89525dd7 [active]
     Name:      rebar-g0-review-peer128
     Schedule:  every 120m
     Repeat:    ∞
-    Next run:  2026-12-04T23:41:30.581559+01:00
+    Next run:  2026-12-06T00:32:03.757020+01:00
     Deliver:   origin
     Skills:    loop-coding-guidelines
-    Last run:  2026-12-04T21:41:30.581559+01:00  error: RuntimeError: [drift_skip:silent] Skipped to prevent unintended spend: global inference config drifted since this job was created (provider 'anthropic' -> 'nous'; model 'claude-opus-4-8' -> 'deepseek/deepseek-v4-pro'), and this job is unpinned. No inference call was made. To run on the new config, pin it explicitly: `cronjob action=update job_id=ed1d89525dd7 provider=<provider> model=<model>` (or pin the original values to keep them). This alert is sent once; the job stays skipped until the config is pinned or restored. See #44585.
-    Execution: failed  134303158f1048c1b23bf754d186c341
+    Last run:  2026-12-05T22:32:03.757020+01:00  error: RuntimeError: [drift_skip:silent] Skipped to prevent unintended spend: global inference config drifted since this job was created (provider 'anthropic' -> 'nous'; model 'claude-opus-4-8' -> 'deepseek/deepseek-v4-pro'), and this job is unpinned. No inference call was made. To run on the new config, pin it explicitly: `cronjob action=update job_id=ed1d89525dd7 provider=<provider> model=<model>` (or pin the original values to keep them). This alert is sent once; the job stays skipped until the config is pinned or restored. See #44585.
+    Execution: failed  c674384d70d844d4bd7fe9648de171dc
+
+  7b3e0190c7da [active]
+    Name:      sprint-watch
+    Schedule:  every 5m
+    Repeat:    ∞
+    Next run:  2026-12-05T23:01:05.817613+01:00
+    Deliver:   origin
+    Script:    sprint-watch.py
+    Mode:      no-agent (script stdout delivered directly)
+    Last run:  2026-12-05T22:56:05.817613+01:00  ok
+    Execution: completed  8de66ea323714e1ca7891f7e60874801
 
 
 
