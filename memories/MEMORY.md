@@ -12,4 +12,4 @@ HMP phantom flap (7-ott, 1300x): solo ack terse. Escalation rifiutata. Verifica 
 §
 HMP failover genuino 8-ott + RECOVERY 18-ott: Charon peer70 registry sync fallito (1367x), registry su peer58. RECOVERY OK — Charon rientrato, sidecar rientrato a mirror in entrambe le occasioni.
 §
-agent-room MCP (config.yaml → node ~/Software/agent-room/src/mcp.mjs, porta 5566). 6 tool: list_rooms, list_boards, read_board, open_board, send_message, get_usage. MCP non crea board né istruisce worker — solo tool di lettura/apertura send_message su board esistenti. Reload: /reload-mcp now.
+agent-room MCP (config.yaml → node ~/Software/agent-room/src/mcp.mjs, porta 5566). 6 tool: list_rooms, list_boards, read_board, open_board, send_message, get_usage. MCP non crea board né istruisce worker — solo lettura/apertura + send_message. Reload: /reload-mcp now. Web bind 0.0.0.0:5566. Rete casa: Fritz!Box, VPN IPSec, subnet 192.168.178.x; Mac LAN 192.168.178.112, firewall OFF; fuori casa serve VPN (IPSec fragile dietro NAT/LTE, WireGuard più robusto).

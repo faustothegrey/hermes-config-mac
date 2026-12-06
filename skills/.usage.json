@@ -3,16 +3,16 @@
     "archived_at": null,
     "created_at": "2026-11-18T12:51:43.399436+00:00",
     "created_by": "agent",
-    "last_patched_at": "2026-11-24T08:07:36.345854+00:00",
+    "last_patched_at": "2026-12-06T07:55:59.693840+00:00",
     "last_reused_patch_generation": 3,
-    "last_used_at": "2026-12-05T13:21:32.461617+00:00",
-    "last_viewed_at": "2026-12-05T13:21:32.458467+00:00",
-    "patch_count": 3,
-    "patch_generation": 3,
+    "last_used_at": "2026-12-06T07:55:25.990522+00:00",
+    "last_viewed_at": "2026-12-06T07:55:25.987255+00:00",
+    "patch_count": 4,
+    "patch_generation": 4,
     "pinned": false,
     "state": "active",
-    "use_count": 13,
-    "view_count": 13
+    "use_count": 15,
+    "view_count": 15
   },
   "agent-second-order-memory": {
     "archived_at": "2026-11-19T10:16:38.008498+00:00",
@@ -820,14 +820,14 @@
     "created_by": "agent",
     "last_patched_at": "2026-11-16T13:23:24.632066+00:00",
     "last_reused_patch_generation": 2,
-    "last_used_at": "2026-11-27T18:10:39.463300+00:00",
-    "last_viewed_at": "2026-11-27T18:10:39.456716+00:00",
+    "last_used_at": "2026-12-06T06:46:36.182306+00:00",
+    "last_viewed_at": "2026-12-06T06:46:36.176143+00:00",
     "patch_count": 2,
     "patch_generation": 2,
     "pinned": false,
     "state": "active",
-    "use_count": 15,
-    "view_count": 15
+    "use_count": 16,
+    "view_count": 16
   },
   "hmp-incident-handling": {
     "archived_at": null,
@@ -835,14 +835,14 @@
     "created_by": "agent",
     "last_patched_at": null,
     "last_reused_patch_generation": 0,
-    "last_used_at": "2026-11-27T18:10:39.459557+00:00",
-    "last_viewed_at": "2026-11-27T18:10:39.453251+00:00",
+    "last_used_at": "2026-12-06T06:46:36.179010+00:00",
+    "last_viewed_at": "2026-12-06T06:46:36.173126+00:00",
     "patch_count": 0,
     "patch_generation": 0,
     "pinned": false,
     "state": "active",
-    "use_count": 6,
-    "view_count": 6
+    "use_count": 7,
+    "view_count": 7
   },
   "hmp-talkshow": {
     "archived_at": null,
@@ -955,13 +955,13 @@
     "created_by": null,
     "last_patched_at": "2026-08-20T10:54:25.435608+00:00",
     "last_reused_patch_generation": 7,
-    "last_used_at": "2026-12-05T21:32:02.555432+00:00",
+    "last_used_at": "2026-12-06T21:35:54.824986+00:00",
     "last_viewed_at": "2026-08-23T13:57:36.730513+00:00",
     "patch_count": 7,
     "patch_generation": 7,
     "pinned": false,
     "state": "active",
-    "use_count": 1084,
+    "use_count": 1096,
     "view_count": 7
   },
   "macos-computer-use": {
