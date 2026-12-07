@@ -52,8 +52,9 @@ STDOUT:
 │ subagent-driven-deve… │ software-development │ local    │ local    │ enabled │
 │ writing-plans         │ software-development │ local    │ local    │ enabled │
 │ ai-cli-quota-monitor… │ sysadmin             │ local    │ local    │ enabled │
+│ ipsec-vpn-clients     │ sysadmin             │ local    │ local    │ enabled │
 └───────────────────────┴──────────────────────┴──────────┴──────────┴─────────┘
-3 hub-installed, 2 builtin, 41 local — 46 enabled, 0 disabled
+3 hub-installed, 2 builtin, 42 local — 47 enabled, 0 disabled
 
 
 
