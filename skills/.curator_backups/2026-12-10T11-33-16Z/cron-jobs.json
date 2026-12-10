@@ -20,15 +20,15 @@
       "schedule_display": "every 5m",
       "repeat": {
         "times": null,
-        "completed": 22184
+        "completed": 27803
       },
-      "enabled": true,
-      "state": "scheduled",
-      "paused_at": null,
+      "enabled": false,
+      "state": "paused",
+      "paused_at": "2026-12-05T09:04:01.811266+01:00",
       "paused_reason": null,
       "created_at": "2026-06-27T05:49:25.004855+02:00",
-      "next_run_at": "2026-11-05T10:15:07.263993+01:00",
-      "last_run_at": "2026-11-05T10:10:07.263993+01:00",
+      "next_run_at": "2026-12-05T09:09:01.271497+01:00",
+      "last_run_at": "2026-12-05T09:04:01.271497+01:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -59,15 +59,15 @@
       "schedule_display": "0 23 * * *",
       "repeat": {
         "times": null,
-        "completed": 177
+        "completed": 212
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-27T06:26:16.568535+02:00",
-      "next_run_at": "2026-11-05T23:00:00+01:00",
-      "last_run_at": "2026-11-04T23:00:32.103483+01:00",
+      "next_run_at": "2026-12-10T23:00:00+01:00",
+      "last_run_at": "2026-12-09T23:01:15.387817+01:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -98,15 +98,15 @@
       "schedule_display": "every 10m",
       "repeat": {
         "times": null,
-        "completed": 11449
+        "completed": 15149
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-28T17:10:09.105845+02:00",
-      "next_run_at": "2026-11-05T10:13:06.330038+01:00",
-      "last_run_at": "2026-11-05T10:03:06.330038+01:00",
+      "next_run_at": "2026-12-10T12:40:44.180460+01:00",
+      "last_run_at": "2026-12-10T12:30:44.180460+01:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -142,15 +142,15 @@
       "schedule_display": "every 1m",
       "repeat": {
         "times": null,
-        "completed": 68915
+        "completed": 86380
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-07-02T12:29:43.601359+02:00",
-      "next_run_at": "2026-11-05T10:10:06.967532+01:00",
-      "last_run_at": "2026-11-05T10:09:06.967532+01:00",
+      "next_run_at": "2026-12-10T12:32:44.314566+01:00",
+      "last_run_at": "2026-12-10T12:31:44.314566+01:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -181,15 +181,15 @@
       "schedule_display": "0 * * * *",
       "repeat": {
         "times": null,
-        "completed": 2094
+        "completed": 2839
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-07-17T18:30:53.556097+02:00",
-      "next_run_at": "2026-11-05T11:00:00+01:00",
-      "last_run_at": "2026-11-05T10:00:07.432717+01:00",
+      "next_run_at": "2026-12-10T13:00:00+01:00",
+      "last_run_at": "2026-12-10T12:01:56.102401+01:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -387,17 +387,17 @@
       "schedule_display": "every 120m",
       "repeat": {
         "times": null,
-        "completed": 733
+        "completed": 1111
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-08-23T15:34:58.578767+02:00",
-      "next_run_at": "2026-11-05T11:59:05.983853+01:00",
-      "last_run_at": "2026-11-05T09:59:05.983853+01:00",
+      "next_run_at": "2026-12-10T13:20:37.436557+01:00",
+      "last_run_at": "2026-12-10T11:20:37.436557+01:00",
       "last_status": "error",
-      "last_error": "RuntimeError: [drift_skip:silent] Skipped to prevent unintended spend: global inference config drifted since this job was created (provider 'anthropic' -> 'openai-codex'; model 'claude-opus-4-8' -> 'gpt-5.6-terra'), and this job is unpinned. No inference call was made. To run on the new config, pin it explicitly: `cronjob action=update job_id=ed1d89525dd7 provider=<provider> model=<model>` (or pin the original values to keep them). This alert is sent once; the job stays skipped until the config is pinned or restored. See #44585.",
+      "last_error": "RuntimeError: [drift_skip:silent] Skipped to prevent unintended spend: global inference config drifted since this job was created (provider 'anthropic' -> 'nous'; model 'claude-opus-4-8' -> 'deepseek/deepseek-v4-pro'), and this job is unpinned. No inference call was made. To run on the new config, pin it explicitly: `cronjob action=update job_id=ed1d89525dd7 provider=<provider> model=<model>` (or pin the original values to keep them). This alert is sent once; the job stays skipped until the config is pinned or restored. See #44585.",
       "last_delivery_error": null,
       "deliver": "origin",
       "origin": {
@@ -414,7 +414,56 @@
       "workdir": null,
       "fire_claim": null,
       "drift_alerted": true
+    },
+    {
+      "id": "7b3e0190c7da",
+      "name": "sprint-watch",
+      "prompt": "",
+      "skills": [],
+      "skill": null,
+      "model": null,
+      "provider": null,
+      "provider_snapshot": null,
+      "model_snapshot": null,
+      "base_url": null,
+      "script": "sprint-watch.py",
+      "no_agent": true,
+      "monitor_script": null,
+      "monitor_url": null,
+      "monitor_state": null,
+      "context_from": null,
+      "schedule": {
+        "kind": "interval",
+        "minutes": 5,
+        "display": "every 5m"
+      },
+      "schedule_display": "every 5m",
+      "repeat": {
+        "times": null,
+        "completed": 1187
+      },
+      "enabled": true,
+      "state": "scheduled",
+      "paused_at": null,
+      "paused_reason": null,
+      "created_at": "2026-12-05T14:50:16.446603+01:00",
+      "next_run_at": "2026-12-10T12:36:44.449214+01:00",
+      "last_run_at": "2026-12-10T12:31:44.449214+01:00",
+      "last_status": "ok",
+      "last_error": null,
+      "last_delivery_error": null,
+      "deliver": "origin",
+      "origin": {
+        "platform": "telegram",
+        "chat_id": "8508115936",
+        "chat_name": "Fausto Lelli",
+        "thread_id": null,
+        "user_id": "8508115936"
+      },
+      "enabled_toolsets": null,
+      "workdir": null,
+      "fire_claim": null
     }
   ],
-  "updated_at": "2026-11-05T10:10:07.264384+01:00"
+  "updated_at": "2026-12-10T12:31:44.449571+01:00"
 }
