@@ -40,12 +40,11 @@ STDOUT:
   Nous Portal   ✓ logged in
     Portal URL: https://portal.nousresearch.com
     Inference:  https://inference-api.nousresearch.com/v1
-    Access exp: 2026-12-11 23:07:42 CET
+    Access exp: 2026-12-12 23:56:11 CET
     Key exp: "<REDACTED>"
     Refresh:    yes
   OpenAI Codex  ✓ logged in
     Auth file:  /Users/fausto/.hermes/auth.json
-    Refreshed:  2026-12-02 23:00:36 CET
   Qwen OAuth    ✗ not logged in (run: qwen auth qwen-oauth)
     Auth file:  /Users/fausto/.qwen/oauth_creds.json
     Error:      Qwen CLI credentials not found. Run 'qwen auth qwen-oauth' first.
@@ -102,8 +101,8 @@ STDOUT:
   Jobs:         6 active, 10 total
 
 ◆ Sessions
-  Active:       5 session(s)
-  Last activity:   2026-08-02
+  Active:       7 session(s)
+  Last activity:       2m ago
 
 ────────────────────────────────────────────────────────────
   Run 'hermes doctor' for detailed diagnostics
