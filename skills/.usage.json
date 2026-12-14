@@ -820,14 +820,14 @@
     "created_by": "agent",
     "last_patched_at": "2026-11-16T13:23:24.632066+00:00",
     "last_reused_patch_generation": 2,
-    "last_used_at": "2026-12-06T06:46:36.182306+00:00",
-    "last_viewed_at": "2026-12-06T06:46:36.176143+00:00",
+    "last_used_at": "2026-12-14T20:12:29.943668+00:00",
+    "last_viewed_at": "2026-12-14T20:12:29.937454+00:00",
     "patch_count": 2,
     "patch_generation": 2,
     "pinned": false,
     "state": "active",
-    "use_count": 16,
-    "view_count": 16
+    "use_count": 17,
+    "view_count": 17
   },
   "hmp-incident-handling": {
     "archived_at": null,
@@ -970,13 +970,13 @@
     "created_by": null,
     "last_patched_at": "2026-08-20T10:54:25.435608+00:00",
     "last_reused_patch_generation": 7,
-    "last_used_at": "2026-12-13T22:00:08.569200+00:00",
+    "last_used_at": "2026-12-14T20:06:45.912011+00:00",
     "last_viewed_at": "2026-08-23T13:57:36.730513+00:00",
     "patch_count": 7,
     "patch_generation": 7,
     "pinned": false,
     "state": "active",
-    "use_count": 1170,
+    "use_count": 1181,
     "view_count": 7
   },
   "macos-computer-use": {
