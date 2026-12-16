@@ -59,15 +59,15 @@
       "schedule_display": "0 23 * * *",
       "repeat": {
         "times": null,
-        "completed": 217
+        "completed": 218
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-27T06:26:16.568535+02:00",
-      "next_run_at": "2026-12-16T23:00:00+01:00",
-      "last_run_at": "2026-12-14T23:01:21.281455+01:00",
+      "next_run_at": "2026-12-17T23:00:00+01:00",
+      "last_run_at": "2026-12-15T23:00:19.481565+01:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -77,8 +77,8 @@
       "workdir": null,
       "profile": null,
       "fire_claim": {
-        "at": "2026-12-15T23:00:04.826308+01:00",
-        "by": "MacPro:831:ab13e69d65d04ae199ccef355b88f0ee"
+        "at": "2026-12-16T23:00:59.218413+01:00",
+        "by": "MacPro:840:b858bb4b800d4e00916ab23525923200"
       }
     },
     {
@@ -101,15 +101,15 @@
       "schedule_display": "every 10m",
       "repeat": {
         "times": null,
-        "completed": 15740
+        "completed": 15827
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-28T17:10:09.105845+02:00",
-      "next_run_at": "2026-12-15T23:03:04.282522+01:00",
-      "last_run_at": "2026-12-15T22:53:04.282522+01:00",
+      "next_run_at": "2026-12-16T23:01:58.961511+01:00",
+      "last_run_at": "2026-12-16T22:51:58.961511+01:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -145,15 +145,15 @@
       "schedule_display": "every 1m",
       "repeat": {
         "times": null,
-        "completed": 89236
+        "completed": 89635
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-07-02T12:29:43.601359+02:00",
-      "next_run_at": "2026-12-15T23:00:04.836726+01:00",
-      "last_run_at": "2026-12-15T22:59:04.836726+01:00",
+      "next_run_at": "2026-12-16T23:00:59.194658+01:00",
+      "last_run_at": "2026-12-16T22:59:59.194658+01:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -184,15 +184,15 @@
       "schedule_display": "0 * * * *",
       "repeat": {
         "times": null,
-        "completed": 2950
+        "completed": 2970
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-07-17T18:30:53.556097+02:00",
-      "next_run_at": "2026-12-16T00:00:00+01:00",
-      "last_run_at": "2026-12-15T22:02:12.529623+01:00",
+      "next_run_at": "2026-12-17T00:00:00+01:00",
+      "last_run_at": "2026-12-16T22:02:07.431122+01:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -207,8 +207,8 @@
       "workdir": null,
       "profile": null,
       "fire_claim": {
-        "at": "2026-12-15T23:00:04.917579+01:00",
-        "by": "MacPro:831:4dfaf4093fd842ca8850a7595a622364"
+        "at": "2026-12-16T23:00:59.371663+01:00",
+        "by": "MacPro:840:2b8f590035eb4147bff0537d425f9274"
       }
     },
     {
@@ -393,15 +393,15 @@
       "schedule_display": "every 120m",
       "repeat": {
         "times": null,
-        "completed": 1169
+        "completed": 1178
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-08-23T15:34:58.578767+02:00",
-      "next_run_at": "2026-12-16T00:01:58.112710+01:00",
-      "last_run_at": "2026-12-15T22:01:58.112710+01:00",
+      "next_run_at": "2026-12-16T23:18:41.500346+01:00",
+      "last_run_at": "2026-12-16T21:18:41.500346+01:00",
       "last_status": "error",
       "last_error": "RuntimeError: [drift_skip:silent] Skipped to prevent unintended spend: global inference config drifted since this job was created (provider 'anthropic' -> 'nous'; model 'claude-opus-4-8' -> 'deepseek/deepseek-v4-pro'), and this job is unpinned. No inference call was made. To run on the new config, pin it explicitly: `cronjob action=update job_id=ed1d89525dd7 provider=<provider> model=<model>` (or pin the original values to keep them). This alert is sent once; the job stays skipped until the config is pinned or restored. See #44585.",
       "last_delivery_error": null,
@@ -446,15 +446,15 @@
       "schedule_display": "every 5m",
       "repeat": {
         "times": null,
-        "completed": 2283
+        "completed": 2436
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-12-05T14:50:16.446603+01:00",
-      "next_run_at": "2026-12-15T23:02:04.670226+01:00",
-      "last_run_at": "2026-12-15T22:57:04.670226+01:00",
+      "next_run_at": "2026-12-16T23:02:59.211828+01:00",
+      "last_run_at": "2026-12-16T22:57:59.211828+01:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -471,5 +471,5 @@
       "fire_claim": null
     }
   ],
-  "updated_at": "2026-12-15T23:00:04.918589+01:00"
+  "updated_at": "2026-12-16T23:00:59.373208+01:00"
 }
