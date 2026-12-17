@@ -11,66 +11,66 @@ STDOUT:
     Name:      Nightly Hermes configuration backup
     Schedule:  0 23 * * *
     Repeat:    ∞
-    Next run:  2026-12-17T23:00:00+01:00
+    Next run:  2026-12-18T23:00:00+01:00
     Deliver:   local
     Script:    hermes-config-backup-nightly.sh
     Mode:      no-agent (script stdout delivered directly)
-    Last run:  2026-12-15T23:00:19.481565+01:00  ok
-    Execution: running  442bdcf73b084812a6cdda600833f898
+    Last run:  2026-12-16T23:01:11.348563+01:00  ok
+    Execution: running  6e8f60daada04430994e4ae23f81582c
 
   78f09e4a6c3a [active]
     Name:      load-analyzer
     Schedule:  every 10m
     Repeat:    ∞
-    Next run:  2026-12-16T23:01:58.961511+01:00
+    Next run:  2026-12-17T23:13:56.580025+01:00
     Deliver:   origin
     Script:    load-analyzer.sh
     Mode:      no-agent (script stdout delivered directly)
-    Last run:  2026-12-16T22:51:58.961511+01:00  ok
-    Execution: completed  530379ae57c846a5b84370b58383efb3
+    Last run:  2026-12-17T23:03:56.580025+01:00  ok
+    Execution: completed  307ef91c660f4e4a89ac9feb61565058
 
   223983237c7d [active]
     Name:      hermes-heartbeat
     Schedule:  every 1m
     Repeat:    ∞
-    Next run:  2026-12-16T23:00:59.194658+01:00
+    Next run:  2026-12-17T23:04:56.144167+01:00
     Deliver:   all
     Script:    heartbeat.sh
     Mode:      no-agent (script stdout delivered directly)
-    Last run:  2026-12-16T22:59:59.194658+01:00  ok
-    Execution: completed  e4d59d2f0f35492494c84d54feef24e1
+    Last run:  2026-12-17T23:03:56.144167+01:00  ok
+    Execution: completed  0b83f9c7082448be9ad6388c0edd21a5
 
   1f301d4c3e9a [active]
     Name:      HMP healthcheck da peer70
     Schedule:  0 * * * *
     Repeat:    ∞
-    Next run:  2026-12-17T00:00:00+01:00
+    Next run:  2026-12-18T00:00:00+01:00
     Deliver:   origin
     Script:    hmp-peer70-healthcheck.sh
     Mode:      no-agent (script stdout delivered directly)
-    Last run:  2026-12-16T22:02:07.431122+01:00  ok
-    Execution: running  f1a0bf82e5854716be229d512872f5a6
+    Last run:  2026-12-17T22:17:06.354898+01:00  ok
+    Execution: running  d9a8c2b6330c4b1daf0e431b79f6e05d
 
   ed1d89525dd7 [active]
     Name:      rebar-g0-review-peer128
     Schedule:  every 120m
     Repeat:    ∞
-    Next run:  2026-12-16T23:18:41.500346+01:00
+    Next run:  2026-12-18T00:22:00.189834+01:00
     Deliver:   origin
     Skills:    loop-coding-guidelines
-    Last run:  2026-12-16T21:18:41.500346+01:00  error: RuntimeError: [drift_skip:silent] Skipped to prevent unintended spend: global inference config drifted since this job was created (provider 'anthropic' -> 'nous'; model 'claude-opus-4-8' -> 'deepseek/deepseek-v4-pro'), and this job is unpinned. No inference call was made. To run on the new config, pin it explicitly: `cronjob action=update job_id=ed1d89525dd7 provider=<provider> model=<model>` (or pin the original values to keep them). This alert is sent once; the job stays skipped until the config is pinned or restored. See #44585.
-    Execution: failed  542f7051544a429aa5194dfdb632f5ae
+    Last run:  2026-12-17T22:22:00.189834+01:00  blocked_config: [blocked_config:silent] provider credential missing: No access token found for Nous Portal login.. Set the provider API key in .env (or `hermes setup`), or pin a working provider via `cronjob action=<REDACTED>
+    Execution: failed  0ae86e1c691f43efa15c8c107222c609
 
   7b3e0190c7da [active]
     Name:      sprint-watch
     Schedule:  every 5m
     Repeat:    ∞
-    Next run:  2026-12-16T23:02:59.211828+01:00
+    Next run:  2026-12-17T23:24:24.067244+01:00
     Deliver:   origin
     Script:    sprint-watch.py
     Mode:      no-agent (script stdout delivered directly)
-    Last run:  2026-12-16T22:57:59.211828+01:00  ok
-    Execution: completed  24a81b00552647e18a13827b86a68db2
+    Last run:  2026-12-17T23:19:24.067244+01:00  ok
+    Execution: completed  a16957340f1a4d208059393935a699b6
 
 
 
