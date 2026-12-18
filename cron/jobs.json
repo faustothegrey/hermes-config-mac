@@ -59,15 +59,15 @@
       "schedule_display": "0 23 * * *",
       "repeat": {
         "times": null,
-        "completed": 219
+        "completed": 220
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-27T06:26:16.568535+02:00",
-      "next_run_at": "2026-12-18T23:00:00+01:00",
-      "last_run_at": "2026-12-16T23:01:11.348563+01:00",
+      "next_run_at": "2026-12-19T23:00:00+01:00",
+      "last_run_at": "2026-12-17T23:19:37.905872+01:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -77,8 +77,8 @@
       "workdir": null,
       "profile": null,
       "fire_claim": {
-        "at": "2026-12-17T23:03:50.063776+01:00",
-        "by": "MacPro:840:5643f8cd72794784a4602426d8e2343c"
+        "at": "2026-12-18T23:04:11.876515+01:00",
+        "by": "MacPro:840:ce01b33fea4448839e03c9925ee36954"
       }
     },
     {
@@ -101,15 +101,15 @@
       "schedule_display": "every 10m",
       "repeat": {
         "times": null,
-        "completed": 15950
+        "completed": 16031
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-28T17:10:09.105845+02:00",
-      "next_run_at": "2026-12-17T23:13:56.580025+01:00",
-      "last_run_at": "2026-12-17T23:03:56.580025+01:00",
+      "next_run_at": "2026-12-18T23:14:20.714213+01:00",
+      "last_run_at": "2026-12-18T23:04:20.714213+01:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -145,15 +145,15 @@
       "schedule_display": "every 1m",
       "repeat": {
         "times": null,
-        "completed": 90223
+        "completed": 90500
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-07-02T12:29:43.601359+02:00",
-      "next_run_at": "2026-12-17T23:04:56.144167+01:00",
-      "last_run_at": "2026-12-17T23:03:56.144167+01:00",
+      "next_run_at": "2026-12-18T23:05:18.838950+01:00",
+      "last_run_at": "2026-12-18T23:04:18.838950+01:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -184,15 +184,15 @@
       "schedule_display": "0 * * * *",
       "repeat": {
         "times": null,
-        "completed": 2994
+        "completed": 3016
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-07-17T18:30:53.556097+02:00",
-      "next_run_at": "2026-12-18T00:00:00+01:00",
-      "last_run_at": "2026-12-17T22:17:06.354898+01:00",
+      "next_run_at": "2026-12-19T00:00:00+01:00",
+      "last_run_at": "2026-12-18T23:03:51.202350+01:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -206,10 +206,7 @@
       "enabled_toolsets": null,
       "workdir": null,
       "profile": null,
-      "fire_claim": {
-        "at": "2026-12-17T23:03:51.959836+01:00",
-        "by": "MacPro:840:c30bb55c2bac448e81129910f3067e98"
-      }
+      "fire_claim": null
     },
     {
       "id": "5a94532c1745",
@@ -393,15 +390,15 @@
       "schedule_display": "every 120m",
       "repeat": {
         "times": null,
-        "completed": 1190
+        "completed": 1201
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-08-23T15:34:58.578767+02:00",
-      "next_run_at": "2026-12-18T00:22:00.189834+01:00",
-      "last_run_at": "2026-12-17T22:22:00.189834+01:00",
+      "next_run_at": "2026-12-19T01:04:26.751514+01:00",
+      "last_run_at": "2026-12-18T23:04:26.751514+01:00",
       "last_status": "blocked_config",
       "last_error": "[blocked_config:silent] provider credential missing: No access token found for Nous Portal login.. Set the provider API key in .env (or `hermes setup`), or pin a working provider via `cronjob action=update job_id=ed1d89525dd7 provider=<p>`.",
       "last_delivery_error": null,
@@ -447,15 +444,15 @@
       "schedule_display": "every 5m",
       "repeat": {
         "times": null,
-        "completed": 2668
+        "completed": 2795
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-12-05T14:50:16.446603+01:00",
-      "next_run_at": "2026-12-17T23:24:24.067244+01:00",
-      "last_run_at": "2026-12-17T23:19:24.067244+01:00",
+      "next_run_at": "2026-12-18T23:09:25.593647+01:00",
+      "last_run_at": "2026-12-18T23:04:25.593647+01:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -472,5 +469,5 @@
       "fire_claim": null
     }
   ],
-  "updated_at": "2026-12-17T23:19:24.068587+01:00"
+  "updated_at": "2026-12-18T23:04:26.764732+01:00"
 }
