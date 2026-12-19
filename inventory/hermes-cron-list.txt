@@ -11,66 +11,66 @@ STDOUT:
     Name:      Nightly Hermes configuration backup
     Schedule:  0 23 * * *
     Repeat:    ∞
-    Next run:  2026-12-19T23:00:00+01:00
+    Next run:  2026-12-20T23:00:00+01:00
     Deliver:   local
     Script:    hermes-config-backup-nightly.sh
     Mode:      no-agent (script stdout delivered directly)
-    Last run:  2026-12-17T23:19:37.905872+01:00  ok
-    Execution: running  a963ffce199046bda1d4fd024e9fc179
+    Last run:  2026-12-18T23:05:18.223103+01:00  ok
+    Execution: running  435ee565be0c4977a087bebe3ff4097f
 
   78f09e4a6c3a [active]
     Name:      load-analyzer
     Schedule:  every 10m
     Repeat:    ∞
-    Next run:  2026-12-18T23:14:20.714213+01:00
+    Next run:  2026-12-19T23:01:03.308416+01:00
     Deliver:   origin
     Script:    load-analyzer.sh
     Mode:      no-agent (script stdout delivered directly)
-    Last run:  2026-12-18T23:04:20.714213+01:00  ok
-    Execution: completed  6d32ac67368d4b90846838a0acaa7294
+    Last run:  2026-12-19T22:51:03.308416+01:00  ok
+    Execution: completed  dbe1edfe4a254a0ea23ec18c460c84d4
 
   223983237c7d [active]
     Name:      hermes-heartbeat
     Schedule:  every 1m
     Repeat:    ∞
-    Next run:  2026-12-18T23:05:18.838950+01:00
+    Next run:  2026-12-19T23:01:04.308975+01:00
     Deliver:   all
     Script:    heartbeat.sh
     Mode:      no-agent (script stdout delivered directly)
-    Last run:  2026-12-18T23:04:18.838950+01:00  ok
-    Execution: completed  ad6d650280ca45119dc41d55f58a134f
+    Last run:  2026-12-19T23:00:04.308975+01:00  ok
+    Execution: completed  992cd86732aa4446ab83460e30412b0c
 
   1f301d4c3e9a [active]
     Name:      HMP healthcheck da peer70
     Schedule:  0 * * * *
     Repeat:    ∞
-    Next run:  2026-12-19T00:00:00+01:00
+    Next run:  2026-12-20T00:00:00+01:00
     Deliver:   origin
     Script:    hmp-peer70-healthcheck.sh
     Mode:      no-agent (script stdout delivered directly)
-    Last run:  2026-12-18T23:03:51.202350+01:00  ok
-    Execution: completed  87d8673674f24c458c7cc37a47a9d0c0
+    Last run:  2026-12-19T22:02:11.217404+01:00  ok
+    Execution: running  d609fbd60cf246699366cd4bf1bec714
 
   ed1d89525dd7 [active]
     Name:      rebar-g0-review-peer128
     Schedule:  every 120m
     Repeat:    ∞
-    Next run:  2026-12-19T01:04:26.751514+01:00
+    Next run:  2026-12-20T00:14:57.586848+01:00
     Deliver:   origin
     Skills:    loop-coding-guidelines
-    Last run:  2026-12-18T23:04:26.751514+01:00  blocked_config: [blocked_config:silent] provider credential missing: No access token found for Nous Portal login.. Set the provider API key in .env (or `hermes setup`), or pin a working provider via `cronjob action=<REDACTED>
-    Execution: failed  6d64a5513eb1439c997cb325c89a1f20
+    Last run:  2026-12-19T22:14:57.586848+01:00  blocked_config: [blocked_config:silent] provider credential missing: No access token found for Nous Portal login.. Set the provider API key in .env (or `hermes setup`), or pin a working provider via `cronjob action=<REDACTED>
+    Execution: failed  5bc1c5b88f954cd5afd8f5615e232dd2
 
   7b3e0190c7da [active]
     Name:      sprint-watch
     Schedule:  every 5m
     Repeat:    ∞
-    Next run:  2026-12-18T23:09:25.593647+01:00
+    Next run:  2026-12-19T23:04:04.062310+01:00
     Deliver:   origin
     Script:    sprint-watch.py
     Mode:      no-agent (script stdout delivered directly)
-    Last run:  2026-12-18T23:04:25.593647+01:00  ok
-    Execution: completed  a5535a3d33e44bfbb369d5ccfdfc3951
+    Last run:  2026-12-19T22:59:04.062310+01:00  ok
+    Execution: completed  a47f3e9f727d4ffa8eed4952414e26a9
 
 
 
