@@ -1,5 +1,5 @@
 model:
-  default: deepseek/deepseek-v4-pro
+  default: deepseek/deepseek-v4.1-flash-1214
   provider: nous
   base_url: https://inference-api.nousresearch.com/v1
 fallback_providers: []
