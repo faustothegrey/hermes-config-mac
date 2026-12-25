@@ -780,7 +780,7 @@
     "patch_count": 74,
     "patch_generation": 18,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 124,
     "view_count": 124
   },
@@ -795,7 +795,7 @@
     "patch_count": 2,
     "patch_generation": 2,
     "pinned": false,
-    "state": "stale",
+    "state": "active",
     "use_count": 6,
     "view_count": 6
   },
@@ -970,13 +970,13 @@
     "created_by": null,
     "last_patched_at": "2026-08-20T10:54:25.435608+00:00",
     "last_reused_patch_generation": 7,
-    "last_used_at": "2026-12-23T21:45:28.133567+00:00",
+    "last_used_at": "2026-12-24T22:47:52.284737+00:00",
     "last_viewed_at": "2026-08-23T13:57:36.730513+00:00",
     "patch_count": 7,
     "patch_generation": 7,
     "pinned": false,
     "state": "active",
-    "use_count": 1278,
+    "use_count": 1287,
     "view_count": 7
   },
   "macos-computer-use": {
@@ -1123,7 +1123,7 @@
     "patch_count": 1,
     "patch_generation": 1,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 2,
     "view_count": 2
   },
