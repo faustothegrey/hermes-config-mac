@@ -9,6 +9,7 @@ STDOUT:
 │ yuanbao               │                      │ local    │ local    │ enabled │
 │ macos-computer-use    │ apple                │ local    │ local    │ enabled │
 │ macos-diagnostics     │ apple                │ local    │ local    │ enabled │
+│ macos-saver-bundles   │ apple                │ local    │ local    │ enabled │
 │ agentctl              │ autonomous-ai-agents │ local    │ local    │ enabled │
 │ delegation-readiness… │ autonomous-ai-agents │ local    │ local    │ enabled │
 │ hermes-agent          │ autonomous-ai-agents │ builtin  │ builtin  │ enabled │
@@ -54,7 +55,7 @@ STDOUT:
 │ ai-cli-quota-monitor… │ sysadmin             │ local    │ local    │ enabled │
 │ ipsec-vpn-clients     │ sysadmin             │ local    │ local    │ enabled │
 └───────────────────────┴──────────────────────┴──────────┴──────────┴─────────┘
-3 hub-installed, 2 builtin, 42 local — 47 enabled, 0 disabled
+3 hub-installed, 2 builtin, 43 local — 48 enabled, 0 disabled
 
 
 
