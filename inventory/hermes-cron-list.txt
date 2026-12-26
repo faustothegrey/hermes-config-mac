@@ -11,66 +11,66 @@ STDOUT:
     Name:      Nightly Hermes configuration backup
     Schedule:  0 23 * * *
     Repeat:    ∞
-    Next run:  2026-12-26T23:00:00+01:00
+    Next run:  2026-12-27T23:00:00+01:00
     Deliver:   local
     Script:    hermes-config-backup-nightly.sh
     Mode:      no-agent (script stdout delivered directly)
-    Last run:  2026-12-25T01:00:54.137043+01:00  ok
-    Execution: running  48b7adfd1f2b488489c023e9bc27a2e2
+    Last run:  2026-12-25T23:00:46.808754+01:00  ok
+    Execution: running  077ee09e6e2c48489c80a880fa6a5e25
 
   78f09e4a6c3a [active]
     Name:      load-analyzer
     Schedule:  every 10m
     Repeat:    ∞
-    Next run:  2026-12-25T23:08:32.873362+01:00
+    Next run:  2026-12-26T23:03:32.298908+01:00
     Deliver:   origin
     Script:    load-analyzer.sh
     Mode:      no-agent (script stdout delivered directly)
-    Last run:  2026-12-25T22:58:32.873362+01:00  ok
-    Execution: completed  0245c4bcc45643f98d7a767c287b08cd
+    Last run:  2026-12-26T22:53:32.298908+01:00  ok
+    Execution: completed  425a330c6ac341fcae00c2b1cd6a5486
 
   223983237c7d [active]
     Name:      hermes-heartbeat
     Schedule:  every 1m
     Repeat:    ∞
-    Next run:  2026-12-25T23:00:32.944394+01:00
+    Next run:  2026-12-26T23:00:32.819956+01:00
     Deliver:   all
     Script:    heartbeat.sh
     Mode:      no-agent (script stdout delivered directly)
-    Last run:  2026-12-25T22:59:32.944394+01:00  ok
-    Execution: completed  745234854efa4b84b13815b94192b4f5
+    Last run:  2026-12-26T22:59:32.819956+01:00  ok
+    Execution: completed  ab76a1ea756c45aca32a69fffdcfe26c
 
   1f301d4c3e9a [active]
     Name:      HMP healthcheck da peer70
     Schedule:  0 * * * *
     Repeat:    ∞
-    Next run:  2026-12-26T00:00:00+01:00
+    Next run:  2026-12-27T00:00:00+01:00
     Deliver:   origin
     Script:    hmp-peer70-healthcheck.sh
     Mode:      no-agent (script stdout delivered directly)
-    Last run:  2026-12-25T22:01:42.822558+01:00  ok
-    Execution: running  b077e45df6aa4858b923ac45f4b0e75d
+    Last run:  2026-12-26T22:01:41.227566+01:00  ok
+    Execution: running  307f396aa23c4f97a1396da433cd63e2
 
   ed1d89525dd7 [active]
     Name:      rebar-g0-review-peer128
     Schedule:  every 120m
     Repeat:    ∞
-    Next run:  2026-12-25T23:35:25.893436+01:00
+    Next run:  2026-12-27T00:22:28.979939+01:00
     Deliver:   origin
     Skills:    loop-coding-guidelines
-    Last run:  2026-12-25T21:35:25.893436+01:00  error: RuntimeError: [drift_skip:silent] Skipped to prevent unintended spend: global inference config drifted since this job was created (provider 'anthropic' -> 'nous'; model 'claude-opus-4-8' -> 'deepseek/deepseek-v4.1-flash-1214'), and this job is unpinned. No inference call was made. To run on the new config, pin it explicitly: `cronjob action=update job_id=ed1d89525dd7 provider=<provider> model=<model>` (or pin the original values to keep them). This alert is sent once; the job stays skipped until the config is pinned or restored. See #44585.
-    Execution: failed  805aa4ceeeab401b939a8b26e4c544f3
+    Last run:  2026-12-26T22:22:28.979939+01:00  error: RuntimeError: [drift_skip:silent] Skipped to prevent unintended spend: global inference config drifted since this job was created (provider 'anthropic' -> 'nous'; model 'claude-opus-4-8' -> 'deepseek/deepseek-v4.1-flash-1214'), and this job is unpinned. No inference call was made. To run on the new config, pin it explicitly: `cronjob action=update job_id=ed1d89525dd7 provider=<provider> model=<model>` (or pin the original values to keep them). This alert is sent once; the job stays skipped until the config is pinned or restored. See #44585.
+    Execution: failed  3e7f5a1ea0834d6bbf136e4607d695b9
 
   7b3e0190c7da [active]
     Name:      sprint-watch
     Schedule:  every 5m
     Repeat:    ∞
-    Next run:  2026-12-25T23:01:32.569893+01:00
+    Next run:  2026-12-26T23:00:32.720093+01:00
     Deliver:   origin
     Script:    sprint-watch.py
     Mode:      no-agent (script stdout delivered directly)
-    Last run:  2026-12-25T22:56:32.569893+01:00  ok
-    Execution: completed  d612014042b2464690ee2ce10a7c8ac5
+    Last run:  2026-12-26T22:55:32.720093+01:00  ok
+    Execution: completed  febca16106f2454994f70dd663d162c8
 
 
 
