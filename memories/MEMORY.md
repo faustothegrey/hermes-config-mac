@@ -6,7 +6,7 @@ Claude CLI a ~/.local/bin/claude. Su macOS la CLI legge le credenziali dal Keych
 §
 Mesh A2A (2026-09-06): POST /v1/runs (NON /v1/hrpl/chat=completion). Body {input, instructions, session_id=thread_id}. 1 thread→N run. 202→polling GET /v1/runs/{run_id}. HMP=fallback offline. peer128: /v1/runs porta 8642 (NON 8765); Bearer API_SERVER_KEY 64char dal dotenv ~/.hermes. GET /v1/runs=405.
 §
-Rete casa: Fritz!Box 7490 (EOL, solo VPN IPSec IKEv1+PSK+XAUTH, niente WireGuard), utenti admin fausto/fritz5596, subnet 192.168.178.x; Mac LAN 192.168.178.112, firewall OFF.
+Host .84 (machiste): Debian 13 sway 1.10 + wayvnc 0.9 (5900 solo loopback, enable_auth=false) -> desktop solo TigerVNC su tunnel ssh -L 5901; 1440x810 in sway config, script ~/bin/rd-machiste.
 §
 Charon/HMP (ott-2026): flap/failover ricorrenti. Registry sync + Sidecar_state.json su peer58. Regola: verificare solo su 2 FAILOVER consecutivi, ack sempre terse. Charon+sidecar rientrati a mirror in ogni occasione.
 §

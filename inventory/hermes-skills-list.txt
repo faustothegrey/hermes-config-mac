@@ -54,8 +54,9 @@ STDOUT:
 │ writing-plans         │ software-development │ local    │ local    │ enabled │
 │ ai-cli-quota-monitor… │ sysadmin             │ local    │ local    │ enabled │
 │ ipsec-vpn-clients     │ sysadmin             │ local    │ local    │ enabled │
+│ remote-desktop-vnc-a… │ sysadmin             │ local    │ local    │ enabled │
 └───────────────────────┴──────────────────────┴──────────┴──────────┴─────────┘
-3 hub-installed, 2 builtin, 43 local — 48 enabled, 0 disabled
+3 hub-installed, 2 builtin, 44 local — 49 enabled, 0 disabled
 
 
 
