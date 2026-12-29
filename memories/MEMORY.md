@@ -11,3 +11,5 @@ Host .84 (machiste): Debian 13 sway 1.10 + wayvnc 0.9 (5900 solo loopback, enabl
 Charon/HMP (ott-2026): flap/failover ricorrenti. Registry sync + Sidecar_state.json su peer58. Regola: verificare solo su 2 FAILOVER consecutivi, ack sempre terse. Charon+sidecar rientrati a mirror in ogni occasione.
 §
 Hermes MCP: tool scoperti solo all'avvio. Uno stdio MCP server (es. agent-room mcp.mjs) che guadagna tool a runtime NON è ri-scoperto auto (auto_reload scatta solo su config.yaml mcp_servers, non sul sorgente). Realign=/reload-mcp (gateway, no restart). Diagnosi: hermes mcp test <server>=count tool live.
+§
+GitHub: account faustothegrey; chiave SSH locale autentica (solo push, non crea repository). L'unico PAT trovato in locale era scaduto/401 (dic 2026).

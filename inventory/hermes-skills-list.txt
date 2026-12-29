@@ -45,6 +45,7 @@ STDOUT:
 │ agent-room            │ software-development │ local    │ local    │ enabled │
 │ agenttalk-operator-s… │ software-development │ local    │ local    │ enabled │
 │ debugging-hermes-tui… │ software-development │ local    │ local    │ enabled │
+│ github-repo-publishi… │ software-development │ local    │ local    │ enabled │
 │ hermes-hmp            │ software-development │ local    │ local    │ enabled │
 │ hermes-s6-container-… │ software-development │ local    │ local    │ enabled │
 │ loop-coding-guidelin… │ software-development │ local    │ local    │ enabled │
@@ -56,7 +57,7 @@ STDOUT:
 │ ipsec-vpn-clients     │ sysadmin             │ local    │ local    │ enabled │
 │ remote-desktop-vnc-a… │ sysadmin             │ local    │ local    │ enabled │
 └───────────────────────┴──────────────────────┴──────────┴──────────┴─────────┘
-3 hub-installed, 2 builtin, 44 local — 49 enabled, 0 disabled
+3 hub-installed, 2 builtin, 45 local — 50 enabled, 0 disabled
 
 
 
