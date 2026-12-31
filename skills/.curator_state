@@ -1,9 +1,9 @@
 {
-  "last_report_path": "/Users/fausto/.hermes/logs/curator/20261224-161141",
-  "last_run_at": "2026-12-24T16:11:41.528920+00:00",
-  "last_run_duration_seconds": 1.739271,
-  "last_run_summary": "auto: 2 marked stale, 1 reactivated; llm: skipped (consolidation off)",
+  "last_report_path": "/Users/fausto/.hermes/logs/curator/20261231-170259",
+  "last_run_at": "2026-12-31T17:02:59.329846+00:00",
+  "last_run_duration_seconds": 1.96954,
+  "last_run_summary": "auto: 1 reactivated; llm: skipped (consolidation off)",
   "last_run_summary_shown_at": null,
   "paused": false,
-  "run_count": 29
+  "run_count": 30
 }
