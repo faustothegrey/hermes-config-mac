@@ -758,16 +758,16 @@
     "archived_at": null,
     "created_at": "2026-08-19T22:53:46.698166+00:00",
     "created_by": "agent",
-    "last_patched_at": "2026-08-21T05:00:58.029642+00:00",
-    "last_reused_patch_generation": 2,
-    "last_used_at": "2026-10-07T06:19:22.796122+00:00",
-    "last_viewed_at": "2026-10-07T06:19:22.793307+00:00",
-    "patch_count": 2,
-    "patch_generation": 2,
+    "last_patched_at": "2027-01-01T18:41:09.417399+00:00",
+    "last_reused_patch_generation": 3,
+    "last_used_at": "2027-01-01T18:41:13.640856+00:00",
+    "last_viewed_at": "2027-01-01T18:41:13.637796+00:00",
+    "patch_count": 3,
+    "patch_generation": 3,
     "pinned": false,
     "state": "stale",
-    "use_count": 17,
-    "view_count": 17
+    "use_count": 19,
+    "view_count": 19
   },
   "hermes-hmp": {
     "archived_at": null,
@@ -775,14 +775,14 @@
     "created_by": null,
     "last_patched_at": "2026-08-17T13:57:30.611703+00:00",
     "last_reused_patch_generation": 2,
-    "last_used_at": "2026-11-20T09:40:58.920357+00:00",
-    "last_viewed_at": "2026-11-20T09:40:58.909188+00:00",
+    "last_used_at": "2027-01-01T18:39:02.160488+00:00",
+    "last_viewed_at": "2027-01-01T18:39:02.156878+00:00",
     "patch_count": 2,
     "patch_generation": 2,
     "pinned": false,
     "state": "active",
-    "use_count": 62,
-    "view_count": 62
+    "use_count": 63,
+    "view_count": 63
   },
   "hermes-peer-ecosystem": {
     "archived_at": null,
@@ -985,13 +985,13 @@
     "created_by": null,
     "last_patched_at": "2026-08-20T10:54:25.435608+00:00",
     "last_reused_patch_generation": 7,
-    "last_used_at": "2026-12-31T21:05:48.357087+00:00",
+    "last_used_at": "2027-01-01T17:07:53.913233+00:00",
     "last_viewed_at": "2026-08-23T13:57:36.730513+00:00",
     "patch_count": 7,
     "patch_generation": 7,
     "pinned": false,
     "state": "active",
-    "use_count": 1361,
+    "use_count": 1371,
     "view_count": 7
   },
   "macos-computer-use": {
@@ -1015,14 +1015,14 @@
     "created_by": "agent",
     "last_patched_at": "2026-12-25T11:30:31.577709+00:00",
     "last_reused_patch_generation": 3,
-    "last_used_at": "2026-12-25T11:30:51.536261+00:00",
-    "last_viewed_at": "2026-12-25T11:30:51.531386+00:00",
+    "last_used_at": "2027-01-01T18:40:21.560955+00:00",
+    "last_viewed_at": "2027-01-01T18:40:21.554233+00:00",
     "patch_count": 75,
     "patch_generation": 3,
     "pinned": false,
     "state": "active",
-    "use_count": 61,
-    "view_count": 61
+    "use_count": 62,
+    "view_count": 62
   },
   "macos-saver-bundles": {
     "archived_at": null,
